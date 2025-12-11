@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048886713428",
+    "project_id": "waste-food-manager-fba77",
+    "storage_bucket": "waste-food-manager-fba77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048886713428:android:1ae8f1da771a500fd821c1",
+        "android_client_info": {
+          "package_name": "com.example.waste_food_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4PcTlLLEtN_Q_ott6jIVPdzTJSmK8QtI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
